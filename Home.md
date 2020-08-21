@@ -3,3 +3,4 @@ trojan-rs在写完之后，使用中经常感觉会有一些比较奇怪的问�
 
 # TODO
 1. BytesMut使用上有个问题，现在是split了之后又调用了extend，但是这个时候新的BytesMut还没销毁，所以旧的内存没有被复用，这会导致buffer比实际要的大
+1. 用iperf3进行udp reserve test发现丢包比直接在服务器上测试要严重的多，这个需要确认一下原因
